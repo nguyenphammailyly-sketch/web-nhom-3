@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chào mừng Ngày Thành lập Quân đội Nhân dân Việt Nam 22/12 - Nhóm 3</title>
+    <style>
+        :root {
+            --xanh-quan-doi: #23461e;
+            --xanh-dam: #162e13;
+            --do-co: #c62828;
+            --vang-sao: #ffd600;
+            --nen-trang: #fdfcf8;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+            line-height: 1.7;
+            margin: 0;
+            padding: 0;
+            background-color: #eef1ea;
+            color: #2c2c2c;
+        }
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        header {
+            background: linear-gradient(135deg, var(--xanh-dam) 0%, var(--xanh-quan-doi) 70%, #335c2c 100%);
+            color: var(--vang-sao);
+            text-align: center;
+            padding: 40px 20px;
+            border-bottom: 6px solid var(--do-co);
+        }
+        .star-icon { font-size: 36px; display: block; margin-bottom: 8px; }
+        header h1 { margin: 0; font-size: 26px; text-transform: uppercase; }
+        header p { color: #ffffff; font-size: 16px; margin-top: 10px; font-style: italic; }
+        nav {
+            background-color: var(--do-co);
+            text-align: center;
+            padding: 12px 0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        nav a {
+            color: #ffffff;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+            font-size: 15px;
+        }
+        nav a:hover { color: var(--vang-sao); }
+        .container {
+            width: 88%;
+            max-width: 900px;
+            margin: 25px auto;
+            background: var(--nen-trang);
+            padding: 25px;
+            border-radius: 10px;
+            border-top: 4px solid var(--xanh-quan-doi);
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+            animation: fadeInUp 0.8s ease-out;
+        }
+        section { margin-bottom: 30px; }
+        h2 {
+            color: var(--xanh-quan-doi);
+            border-left: 5px solid var(--do-co);
+            padding-left: 12px;
+            font-size: 21px;
+        }
+        .flag-box {
+            overflow: hidden;
+            border-radius: 8px;
+            border: 3px solid var(--xanh-quan-doi);
+            margin: 20px 0;
+        }
+        .banner-img {
+            width: 100%;
+            max-height: 380px;
+            object-fit: cover;
+            display: block;
+            transition: transform 0.5s ease;
+        }
+        .flag-box:hover .banner-img { transform: scale(1.04); }
+        .caption { text-align: center; font-size: 14px; color: #555; font-style: italic; margin-top: -10px; }
+        table { width: 100%; border-collapse: collapse; margin: 15px 0; background: white; }
+        th { background-color: var(--xanh-quan-doi); color: var(--vang-sao); padding: 12px; text-align: left; border: 1px solid #1b3617; }
+        td { padding: 12px; border: 1px solid #d5dcd0; }
+        tr:nth-child(even) { background-color: #f4f7f1; }
+        ul.army-list { list-style: none; padding-left: 0; }
+        ul.army-list li {
+            padding: 10px 15px;
+            margin-bottom: 10px;
+            background-color: #f4f7f1;
+            border-left: 4px solid var(--xanh-quan-doi);
+        }
+        ul.army-list li::before { content: "★ "; color: var(--do-co); font-weight: bold; }
+        .wishes-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 15px; margin-bottom: 20px; }
+        .wish-card {
+            background: #fffdf5;
+            border: 1px solid #e6d8a8;
+            border-left: 4px solid var(--do-co);
+            padding: 15px;
+            border-radius: 6px;
+        }
+        .wish-card p { margin: 0 0 8px 0; font-style: italic; }
+        .wish-card span { font-size: 13px; font-weight: bold; color: var(--xanh-quan-doi); }
+        .form-box { background-color: #f4f7f1; padding: 20px; border-radius: 8px; border: 1px solid #d5dcd0; }
+        .form-group { margin-bottom: 14px; }
+        label { display: block; font-weight: bold; margin-bottom: 5px; color: var(--xanh-dam); }
+        input[type="text"], textarea { width: 100%; padding: 10px; border: 1px solid #bcc7b4; border-radius: 5px; box-sizing: border-box; }
+        button {
+            background-color: var(--do-co);
+            color: #ffffff;
+            border: none;
+            padding: 11px 24px;
+            font-size: 15px;
+            font-weight: bold;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        button:hover { background-color: #9e1c1c; }
+        footer {
+            background-color: var(--xanh-dam);
+            color: #e0e6dc;
+            text-align: center;
+            padding: 20px 15px;
+            margin-top: 30px;
+            border-top: 4px solid var(--vang-sao);
+            font-size: 14px;
+        }
+        footer strong { color: var(--vang-sao); }
+        @media (max-width: 650px) { .wishes-grid { grid-template-columns: 1fr; } }
+    </style>
+</head>
+<body>
+    <header>
+        <span class="star-icon">★</span>
+        <h1>Chào mừng Ngày Thành lập Quân đội Nhân dân Việt Nam</h1>
+        <p>Kỷ niệm ngày 22/12 – Sáng mãi phẩm chất cao đẹp "Bộ đội Cụ Hồ"</p>
+    </header>
+    <nav>
+        <a href="#lich-su">Lịch sử ra đời</a>
+        <a href="#moc-son">Mốc son lịch sử</a>
+        <a href="#pham-chat">Phẩm chất Bộ đội Cụ Hồ</a>
+        <a href="#loi-chuc">Góc tri ân 22/12</a>
+    </nav>
+    <div class="container">
+        <section id="lich-su">
+            <h2>1. Lịch sử ra đời Quân đội Nhân dân Việt Nam</h2>
+            <p>Ngày <strong>22/12/1944</strong>, tại khu rừng Trần Hưng Đạo thuộc huyện Nguyên Bình, tỉnh Cao Bằng, <em>Đội Việt Nam Tuyên truyền Giải phóng quân</em> – tiền thân của Quân đội Nhân dân Việt Nam – đã chính thức được thành lập theo chỉ thị của lãnh tụ Hồ Chí Minh.</p>
+            <p>Từ 34 chiến sĩ đầu tiên dưới sự chỉ huy của Đại tướng <strong>Võ Nguyên Giáp</strong>, Quân đội ta đã không ngừng lớn mạnh, cùng toàn dân tộc viết nên những trang sử vàng chói lọi trong sự nghiệp đấu tranh giải phóng dân tộc và bảo vệ vững chắc Tổ quốc Việt Nam xã hội chủ nghĩa.</p>
+            <div class="flag-box">
+                <img class="banner-img" src="https://vovworld.vn" alt="Cờ Tổ quốc Việt Nam tung bay">
+            </div>
+            <p class="caption">Lá cờ đỏ sao vàng tung bay – Biểu tượng thiêng liêng của độc lập, tự do và niềm tự hào dân tộc.</p>
+        </section>
+        <section id="moc-son">
+            <h2>2. Những mốc son lịch sử tiêu biểu</h2>
+            <table>
+                <tr>
+                    <th style="width: 22%;">Thời gian</th>
+                    <th>Sự kiện lịch sử trọng đại</th>
+                </tr>
+                <tr>
+                    <td><strong>22/12/1944</strong></td>
+                    <td>Thành lập Đội Việt Nam Tuyên truyền Giải phóng quân tại Cao Bằng.</td>
+                </tr>
+                <tr>
+                    <td><strong>07/05/1954</strong></td>
+                    <td>Chiến thắng lịch sử Điện Biên Phủ "lừng lẫy năm châu, chấn động địa cầu".</td>
+                </tr>
+                <tr>
+                    <td><strong>30/04/1975</strong></td>
+                    <td>Đại thắng mùa Xuân năm 1975, giải phóng hoàn toàn miền Nam, thống nhất đất nước.</td>
+                </tr>
+                <tr>
+                    <td><strong>22/12/1989</strong></td>
+                    <td>Lần đầu tiên tổ chức "Ngày hội Quốc phòng toàn dân" trên phạm vi cả nước.</td>
+                </tr>
+            </table>
+        </section>
+        <section id="pham-chat">
+            <h2>3. Sáng mãi phẩm chất "Bộ đội Cụ Hồ"</h2>
+            <ul class="army-list">
+                <li>Trung với Đảng, hiếu với dân, sẵn sàng chiến đấu hy sinh vì độc lập, tự do của Tổ quốc.</li>
+                <li>Nhiệm vụ nào cũng hoàn thành, khó khăn nào cũng vượt qua, kẻ thù nào cũng đánh thắng.</li>
+                <li>Luôn xung kích đi đầu nơi tuyến đầu phòng chống thiên tai, cứu hộ cứu nạn, là điểm tựa vững chắc của nhân dân trong thời bình.</li>
+            </ul>
+        </section>
+        <section id="loi-chuc">
+            <h2>4. Góc tri ân nhân ngày 22/12</h2>
+            <div class="wishes-grid">
+                <div class="wish-card">
+                    <p>"Nhân ngày 22/12, kính chúc các chú, các anh bộ đội luôn dồi dào sức khỏe, vững vàng tay súng để bảo vệ bình yên cho bầu trời và vùng biển thiêng liêng của Tổ quốc."</p>
+                    <span>— Lời chúc từ Tập thể Nhóm 3</span>
+                </div>
+                <div class="wish-card">
+                    <p>"Tự hào tiếp bước truyền thống cha anh, thế hệ học sinh chúng em nguyện ra sức học tập, rèn luyện để góp phần xây dựng đất nước ngày càng giàu đẹp."</p>
+                    <span>— Tuổi trẻ học đường tri ân</span>
+                </div>
+            </div>
+            <div class="form-box">
+                <form onsubmit="alert('Cảm ơn bạn đã gửi lời chúc ý nghĩa tới các chiến sĩ Quân đội Nhân dân Việt Nam!'); this.reset(); return false;">
+                    <div class="form-group">
+                        <label for="fullname">Họ và tên của bạn:</label>
+                        <input type="text" id="fullname" name="fullname" placeholder="Nhập họ tên..." required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Gửi thêm lời chúc của riêng bạn:</label>
+                        <textarea id="message" name="message" rows="3" placeholder="Viết lời tri ân tới các chiến sĩ..." required></textarea>
+                    </div>
